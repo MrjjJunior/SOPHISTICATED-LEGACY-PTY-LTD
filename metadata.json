@@ -1,0 +1,6 @@
+{
+  "name": "SOPHISTICATED LEGACY PTY LTD",
+  "description": "Precision computers, flagship smartphones, and engineered connectivity cables from SOPHISTICATED LEGACY PTY LTD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
